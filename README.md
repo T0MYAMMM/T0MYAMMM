@@ -1,6 +1,6 @@
 # Thomas Stefen Mardianto
 
-**Software Engineer** · Jakarta, Indonesia
+**Software & Data Engineer** · Jakarta, Indonesia
 
 I build things end to end — the pipelines that move data, and the products that
 sit on top of them. FastAPI and Next.js as readily as Airflow and Kafka. Most of
