@@ -50,6 +50,12 @@ vault for passwords, secure notes and documents. FastAPI + SQLAlchemy behind a
 REST API, Next.js 16 frontend with shadcn/ui and TanStack Query, httpOnly
 cookie auth. Fully decoupled — the frontend never server-renders your data.
 
+**[DocGen](https://github.com/T0MYAMMM/docs-generator-app)** — Documentation
+generator for TypeScript, JavaScript and Python. Static analysis owns everything
+factual — signatures, types, docstrings, decorators — and an optional local LLM
+writes prose only for symbols that lack it. Runs entirely on your machine, no
+API keys.
+
 **[log-geulis](https://github.com/T0MYAMMM/log-geulis)** — A language-agnostic
 standard log format plus the tooling around it. *Geulis* is Sundanese for
 beautiful, because logs deserve to be.
@@ -66,16 +72,31 @@ identification, aquarium tracking, maintenance reminders. React Native + Expo.
 — Real-time monitoring for distributed servers: CPU, memory, disk, network,
 uptime and Tailscale identity per machine. Go backend, Next.js frontend.
 
-### Data & infrastructure
+### Data acquisition
+
+Collecting data at scale is the thread running through most of my work —
+government registries, academic archives, marketplaces, news and social
+platforms. A representative slice:
+
+**[crawler-docker](https://github.com/T0MYAMMM/crawler-docker)** — Distributed
+scraping system on Dockerized Scrapyd with Kubernetes orchestration, processing
+5,400 phrases hourly across multiple search engines.
+
+**[kemenkes-apotek-rs-selenium-scraper](https://github.com/T0MYAMMM/kemenkes-apotek-rs-selenium-scraper)**
+— Selenium scraper collecting Indonesia's publicly listed pharmacies and
+hospitals — names, locations and addresses — reconciled from two sources and
+exported for analysis.
+
+**[tlusr-scraper-playground](https://github.com/T0MYAMMM/tlusr-scraper-playground)**
+— Next.js dashboard over a `Crawler → Scraper → Parser` pipeline: live queue
+monitoring and a browser for the structured articles the parser emits.
+
+### Data & tooling
 
 **[data-transformer](https://github.com/T0MYAMMM/data-transformer)** — A
 browser-based transformation tool for data work: load CSV, TSV, Excel or JSON
 with format auto-detection, run Python transforms over it, and diff or merge
 two datasets side by side.
-
-**[crawler-docker](https://github.com/T0MYAMMM/crawler-docker)** — Distributed
-scraping system on Dockerized Scrapyd with Kubernetes orchestration, processing
-5,400 phrases hourly across multiple search engines.
 
 **[idn-stock-forecasting-mlops](https://github.com/T0MYAMMM/idn-stock-forecasting-mlops)**
 — End-to-end MLOps pipeline forecasting BBCA stock: automated collection via
