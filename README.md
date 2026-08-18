@@ -1,35 +1,105 @@
-[![MasterHead](https://cdna.artstation.com/p/assets/images/images/016/362/200/original/elizabeth-gross-acs-count-down-400px.gif?1551878609)](https://user-images.githubusercontent.com/58959408/232639433-cb0aea21-66f0-4508-a771-85e2089c5a87.gif)
+# Thomas Stefen Mardianto
 
-<h1 align="center">Hi 👋, I'm Thomas Stefen Mardianto</h1>
-<h3 align="center">A passionate Information System and Technology (IST) student from ITB</h3>
-<img align="right" alt "Coding" width="400" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTJmYjlkMmFmYjg3NDM4MDk1OWJmODA5OGM5NTNiYjI1YjVlMDEyYiZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/qgQUggAC3Pfv687qPC/giphy.gif">
+**Software Engineer** · Jakarta, Indonesia
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=t0myammm&label=Profile%20views&color=0e75b6&style=flat" alt="t0myammm" /> </p>
+I build things end to end — the pipelines that move data, and the products that
+sit on top of them. FastAPI and Next.js as readily as Airflow and Kafka. Most of
+what I make starts as something I wanted to exist and couldn't find.
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-thomas--stefen.vercel.app-1f2328?style=flat-square)](https://thomas-stefen.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-thomasstefenm-1f2328?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thomasstefenm/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-t0myam-1f2328?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/t0myam/)
+[![Email](https://img.shields.io/badge/Email-thomasstefenm%40gmail.com-1f2328?style=flat-square&logo=gmail&logoColor=white)](mailto:thomasstefenm@gmail.com)
 
-- 🔭 I’m currently working on [ReCreate](https://github.com/T0MYAMMM/ReCreate_ML)
+---
 
-- 🌱 I’m currently learning **React Native, TensorFlow**
+## Now
 
-- 👨‍💻 All of my projects are available at [https://github.com/T0MYAMMM](https://github.com/T0MYAMMM)
+**Data Engineer @ SG-EDTS** — GCP-based ETL pipelines across external APIs,
+online sources, and raw spreadsheet reports. Airflow for orchestration, BigQuery
+for the warehouse, Looker for reporting.
 
-- 📫 How to reach me **thomasstefenm@gmail.com** [**@portfolionyatom**](https://instagram.com/portofolionyatom) [**MyPortfolios**](https://portfolionyatom.vercel.app)
+Two years before that at **Nolimit Indonesia**, building extraction systems and
+data pipelines on Django, Scrapy, Celery and Kafka — plus the Grafana and
+Prometheus monitoring to know when they broke.
 
-- ⚡ Fun fact **I know what is the color of nothing**
+Outside of work I build products: full-stack apps, developer tooling, and the
+occasional thing that exists purely because it annoyed me that it didn't.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/thomas-stefen-mardianto--940357202" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="thomas-stefen-mardianto--940357202" height="30" width="40" /></a>
-<a href="https://instagram.com/thomaassm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="thomaassm" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/thomas stefen mardianto" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="thomas stefen mardianto" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.haskell.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Haskell-Logo.svg" alt="haskell" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## What I work with
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=t0myammm&show_icons=true&locale=en&layout=compact" alt="t0myammm" /></p>
+| | |
+|---|---|
+| **Languages** | Python · TypeScript · JavaScript · Go · Scala · SQL |
+| **Product** | Next.js · React · React Native · Tailwind · shadcn/ui |
+| **Backend** | FastAPI · Django · Node.js · Express · PostgreSQL |
+| **Data** | Airflow · BigQuery · Kafka · Celery · Looker |
+| **Acquisition** | Scrapy · Scrapyd · Playwright · Selenium |
+| **Infra** | Docker · Kubernetes · GCP · Grafana · Prometheus |
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=t0myammm&show_icons=true&locale=en" alt="t0myammm" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=t0myammm&" alt="t0myammm" /></p>
+## Selected work
+
+### Products & tooling
+
+**[PUSAKA](https://github.com/T0MYAMMM/pusaka-app)** — End-to-end encrypted
+vault for passwords, secure notes and documents. FastAPI + SQLAlchemy behind a
+REST API, Next.js 16 frontend with shadcn/ui and TanStack Query, httpOnly
+cookie auth. Fully decoupled — the frontend never server-renders your data.
+
+**[log-geulis](https://github.com/T0MYAMMM/log-geulis)** — A language-agnostic
+standard log format plus the tooling around it. *Geulis* is Sundanese for
+beautiful, because logs deserve to be.
+
+**[social-media-content-management](https://github.com/T0MYAMMM/social-media-content-management)**
+— *Cadence*, a content platform for Instagram and Threads: ideation → production
+→ release, with an AI copilot that learns your brand voice. Next.js 16, React 19, Convex.
+
+**[nille-app](https://github.com/T0MYAMMM/nille-app)** — *The Ocean in Your
+Pocket.* Cross-platform app for ornamental fish hobbyists — species
+identification, aquarium tracking, maintenance reminders. React Native + Expo.
+
+**[distributed-server-monitoring-dashboard](https://github.com/T0MYAMMM/distributed-server-monitoring-dashboard)**
+— Real-time monitoring for distributed servers: CPU, memory, disk, network,
+uptime and Tailscale identity per machine. Go backend, Next.js frontend.
+
+### Data & infrastructure
+
+**[data-transformer](https://github.com/T0MYAMMM/data-transformer)** — A
+browser-based transformation tool for data work: load CSV, TSV, Excel or JSON
+with format auto-detection, run Python transforms over it, and diff or merge
+two datasets side by side.
+
+**[crawler-docker](https://github.com/T0MYAMMM/crawler-docker)** — Distributed
+scraping system on Dockerized Scrapyd with Kubernetes orchestration, processing
+5,400 phrases hourly across multiple search engines.
+
+**[idn-stock-forecasting-mlops](https://github.com/T0MYAMMM/idn-stock-forecasting-mlops)**
+— End-to-end MLOps pipeline forecasting BBCA stock: automated collection via
+yfinance, feature engineering, hyperparameter tuning, MLflow model registry.
+
+---
+
+## Currently exploring
+
+AI agent tooling and orchestration — how agents check in, report progress, and
+leave artifacts behind ([claude-agents-marksman](https://github.com/T0MYAMMM/claude-agents-marksman),
+[my-personal-claude-agent-skills](https://github.com/T0MYAMMM/my-personal-claude-agent-skills)).
+Alongside that, a scraping and article-parsing platform, built end to end.
+
+---
+
+## Background
+
+**B.Eng, Information System & Technology** — Institut Teknologi Bandung, 2020–2024
+
+Previously an IT Associate Consultant Intern at Altha Consulting, working on ERP
+system audits and national data center assessment.
+
+---
+
+<sub>A good share of my work lives in private repositories — what's public here is
+a slice, not the whole picture. Happy to talk through the rest.</sub>
