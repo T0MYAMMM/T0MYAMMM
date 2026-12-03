@@ -32,8 +32,8 @@ occasional thing that exists purely because it annoyed me that it didn't.
 
 | | |
 |---|---|
-| **Languages** | Python · TypeScript · JavaScript · Go · Scala · SQL |
-| **Product** | Next.js · React · React Native · Tailwind · shadcn/ui |
+| **Languages** | Python · TypeScript · JavaScript · Go · Rust · Scala · SQL |
+| **Product** | Next.js · React · React Native / Expo · Tailwind · shadcn/ui · Convex |
 | **Backend** | FastAPI · Django · Node.js · Express · PostgreSQL |
 | **Data** | Airflow · BigQuery · Kafka · Celery · Looker |
 | **Acquisition** | Scrapy · Scrapyd · Playwright · Selenium |
@@ -45,10 +45,20 @@ occasional thing that exists purely because it annoyed me that it didn't.
 
 ### Products & tooling
 
+**[Command Kestrel](https://github.com/T0MYAMMM/command-kestrel)** — A calm
+local dashboard for one machine — Windows, WSL2, Linux or macOS. Storage,
+memory, processes and battery at a glance, cleanup that only runs after you
+approve it, and a read-only MCP server so AI agents can check the machine
+before a big build or download. Rust.
+
 **[PUSAKA](https://github.com/T0MYAMMM/pusaka-app)** — End-to-end encrypted
 vault for passwords, secure notes and documents. FastAPI + SQLAlchemy behind a
 REST API, Next.js 16 frontend with shadcn/ui and TanStack Query, httpOnly
 cookie auth. Fully decoupled — the frontend never server-renders your data.
+
+**[Inharmonia](https://github.com/T0MYAMMM/inharmonia)** — A calm practice room
+for piano harmony: chords, voicings, progressions, comping and fills.
+React + Vite.
 
 **[DocGen](https://github.com/T0MYAMMM/docs-generator-app)** — Documentation
 generator for TypeScript, JavaScript and Python. Static analysis owns everything
@@ -56,21 +66,24 @@ factual — signatures, types, docstrings, decorators — and an optional local 
 writes prose only for symbols that lack it. Runs entirely on your machine, no
 API keys.
 
+**[distributed-server-monitoring-dashboard](https://github.com/T0MYAMMM/distributed-server-monitoring-dashboard)**
+— Real-time monitoring for distributed servers: CPU, memory, disk, network,
+uptime and Tailscale identity per machine. Go backend, Next.js frontend.
+
 **[log-geulis](https://github.com/T0MYAMMM/log-geulis)** — A language-agnostic
 standard log format plus the tooling around it. *Geulis* is Sundanese for
 beautiful, because logs deserve to be.
-
-**[social-media-content-management](https://github.com/T0MYAMMM/social-media-content-management)**
-— *Cadence*, a content platform for Instagram and Threads: ideation → production
-→ release, with an AI copilot that learns your brand voice. Next.js 16, React 19, Convex.
 
 **[nille-app](https://github.com/T0MYAMMM/nille-app)** — *The Ocean in Your
 Pocket.* Cross-platform app for ornamental fish hobbyists — species
 identification, aquarium tracking, maintenance reminders. React Native + Expo.
 
-**[distributed-server-monitoring-dashboard](https://github.com/T0MYAMMM/distributed-server-monitoring-dashboard)**
-— Real-time monitoring for distributed servers: CPU, memory, disk, network,
-uptime and Tailscale identity per machine. Go backend, Next.js frontend.
+**In private repos** — *Ikimasho*, a travel planner and journal (Next.js web +
+Expo mobile) with an MCP server so an AI agent can plan a trip with you;
+*Doeedd*, a budgeting app (NestJS API, React PWA, shared Zod contracts) with a
+Python finance agent; *CertAcademy*, local study apps for 59 cloud, data and AI
+certifications across 8 academies; *Merlin Times*, a private daily digital
+newspaper put together by a scheduled agent.
 
 ### Data acquisition
 
@@ -106,10 +119,14 @@ yfinance, feature engineering, hyperparameter tuning, MLflow model registry.
 
 ## Currently exploring
 
-AI agent tooling and orchestration — how agents check in, report progress, and
-leave artifacts behind ([claude-agents-marksman](https://github.com/T0MYAMMM/claude-agents-marksman),
-[my-personal-claude-agent-skills](https://github.com/T0MYAMMM/my-personal-claude-agent-skills)).
-Alongside that, a scraping and article-parsing platform, built end to end.
+**[Cadence](https://github.com/T0MYAMMM/social-media-content-management)** — a
+social content OS for Instagram and Threads that runs the whole rhythm from
+spark to published: an idea board, a studio for single posts and multi-slide
+stories, a drag-and-drop pipeline, a calendar, analytics and one inbox for
+comments, mentions and DMs. At its centre is a brand profile (voice, pillars,
+audience, goals) and an AI copilot grounded in it and in your past content,
+using vector search over Convex and Claude. Next.js 16, React 19, Convex,
+Tailwind 4.
 
 ---
 
